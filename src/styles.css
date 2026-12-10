@@ -131,3 +131,14 @@ main>.sec:first-child{padding-top:150px}
 /* ---- v3.1: brand side by side ---- */
 .nav__brand{flex-direction:row;align-items:baseline;gap:14px;font-size:30px}
 @media(max-width:480px){.nav__brand small{display:none}}
+
+/* ---- v3.2: Champagne Ivory (#E9D8B5) accents ---- */
+:root{--ivory:#E9D8B5}
+/* top nav: logo + Menu button (blend mode removed so the exact colour shows) */
+.nav{mix-blend-mode:normal;color:var(--ivory)}
+.nav__brand,.nav__brand em,.nav__brand small,.nav__links a,.nav__status,.nav__status a{color:var(--ivory)}
+.burger{color:var(--ivory);border-color:var(--ivory)}
+/* "This week" section: box labels, course links, empty-state text */
+#this-week .box .label,#this-week .wk p,#this-week .box>p:not(.label){color:var(--ivory)}
+/* FAQ questions (text + ▶ marker) */
+summary{color:var(--ivory)}
