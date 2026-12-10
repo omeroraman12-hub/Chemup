@@ -1,8 +1,8 @@
 export const courses = [
   { id:'quantum', name:'Quantum Chemistry', lessons:[{ t:'Eigen-energy of a Particle in a Box', d:'22 Nov 2026', pdf:'/pdfs/quantum.pdf' }] },
-  { id:'reaction', name:'Reaction Kinetics', lessons:[{ t:'Rate Laws of 1st and 2nd Order Reactions', d:'22 Nov 2026', pdf:'/pdfs/reaction.pdf' }] },
+  { id:'reaction', name:'Reaction Kinetics', lessons:[{ t:'Rate Laws of 1st and 2nd Order Reactions', d:'22 Nov 2026', pdf:'/pdfs/reaction.pdf', sol:'/pdfs/reaction_solution.pdf' }] },
   { id:'organic', name:'Organic Chemistry', lessons:[{ t:'Predicting the Major Product of an E2 Reaction', d:'22 Nov 2026', pdf:'/pdfs/organic.pdf' }] },
-  { id:'thermo', name:'Thermodynamics', lessons:[{ t:'Thermodynamics of the Quantum Harmonic Oscillator', d:'22 Nov 2026', pdf:'/pdfs/thermo.pdf' }] },
+  { id:'thermo', name:'Thermodynamics', lessons:[{ t:'Van der Waals Gases and Compressibility Factor', d:'10 Dec 2026', pdf:'/pdfs/thermo_vdw_compressibility.pdf' }, { t:'Van der Waals Gases and Boyle Temperature', d:'10 Dec 2026', pdf:'/pdfs/thermo_vdw_boyle.pdf' }, { t:'Thermodynamics of the Quantum Harmonic Oscillator', d:'22 Nov 2026', pdf:'/pdfs/thermo.pdf' }] },
   { id:'analytical', name:'Analytical Chemistry', lessons:[] },
   { id:'inorganic', name:'Inorganic Chemistry', lessons:[] },
 ];

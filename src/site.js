@@ -33,16 +33,18 @@ if (page === 'course') {
   const c = courses.find((x) => x.id === new URLSearchParams(location.search).get('c')) || courses[0];
   const l0 = c.lessons[0];
   document.querySelector('#title').textContent = c.name;
-  document.querySelector('#lessons').innerHTML = l0 ? c.lessons.map((l, i) => `<li class="${i ? '' : 'current'}"><a href="${l.pdf}" target="_blank" rel="noopener">${l.t}</a><em>${l.d}</em></li>`).join('') : '<li><span class="dim">No content yet</span></li>';
+  document.querySelector('#lessons').innerHTML = l0 ? c.lessons.map((l, i) => `<li class="${i ? '' : 'current'}"><a href="${l.pdf}" target="_blank" rel="noopener">${l.t}</a><em>${l.sol ? `<a class="sol" href="${l.sol}" target="_blank" rel="noopener">Solution (PDF)</a> · ` : ''}${l.d}</em></li>`).join('') : '<li><span class="dim">No content yet</span></li>';
   const pdf = document.querySelector('#pdf');
   if (l0) pdf.href = l0.pdf; else pdf.hidden = true;
-  const msg = { en: [l0 ? 'No video yet' : 'No content yet', 'Download PDF'], tr: [l0 ? 'Henüz video yok' : 'Henüz içerik yok', 'PDF indir'] };
-  const set = (l) => { document.querySelector('#vmsg').textContent = msg[l][0]; pdf.textContent = msg[l][1];
+  const sol = document.querySelector('#sol');
+  if (l0 && l0.sol) { sol.href = l0.sol; sol.hidden = false; }
+  const msg = { en: [l0 ? 'No video yet' : 'No content yet', 'Download PDF', 'Download solution'], tr: [l0 ? 'Henüz video yok' : 'Henüz içerik yok', 'PDF indir', 'Çözümü indir'] };
+  const set = (l) => { document.querySelector('#vmsg').textContent = msg[l][0]; pdf.textContent = msg[l][1]; sol.textContent = msg[l][2];
     document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.l === l)); };
   document.querySelectorAll('.lang button').forEach((b) => (b.onclick = () => set(b.dataset.l))); set('en');
 }
 if (page === 'mini') document.querySelector('#minis').innerHTML = none;
 if (page === 'resources') {
-  const items = courses.flatMap((c) => c.lessons.map((l) => ({ ...l, course: c.name })));
+  const items = courses.flatMap((c) => c.lessons.flatMap((l) => [{ ...l, course: c.name }, ...(l.sol ? [{ t: l.t + ' — Solution', pdf: l.sol, course: c.name }] : [])]));
   document.querySelector('#res').innerHTML = items.length ? items.map((r) => `<a class="row" href="${r.pdf}" target="_blank" rel="noopener"><div><h3>${r.t}</h3><p>${r.course} · PDF</p></div><span>PDF ↓</span></a>`).join('') : none;
 }

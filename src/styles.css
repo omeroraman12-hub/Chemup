@@ -142,3 +142,4 @@ main>.sec:first-child{padding-top:150px}
 #this-week .box .label,#this-week .wk p,#this-week .box>p:not(.label){color:var(--ivory)}
 /* FAQ questions (text + ▶ marker) */
 summary{color:var(--ivory)}
+.sol{color:var(--ivory)}.sol:hover{text-decoration:underline}
