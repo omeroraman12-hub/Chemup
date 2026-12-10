@@ -7,7 +7,7 @@ if (AUTH.url && !token && ['courses', 'course', 'resources', 'account'].includes
   location.replace('/auth.html?next=' + encodeURIComponent(location.pathname + location.search));
 const logout = () => { localStorage.removeItem('chemup_token'); localStorage.removeItem('chemup_refresh'); location.href = '/'; };
 const cu = (s) => s.replace('ChemUp', '<span class="cu">ChemUp</span>');
-const links = [['Home','/'],['This week in ChemUp','/#this-week'],['Courses','/courses.html'],['Mini Lectures','/mini-lectures.html'],['Resources','/resources.html'],['About','/#about'],['Join our team','/#join'],['Contact','/#contact']];
+const links = [['Home','/'],['This week in ChemUp','/#this-week'],['Courses','/courses.html'],['Mini Lectures','/mini-lectures.html'],['Resources','/resources.html'],['Games','/games.html'],['About','/#about'],['Join our team','/#join'],['Contact','/#contact']];
 const acct = token ? '<a href="/account.html">My account</a><a href="#" data-logout>Log out</a>' : '<a href="/auth.html">Sign up / Log in</a>';
 document.body.insertAdjacentHTML('afterbegin', `
 <header class="nav"><a class="nav__brand" href="/">Chem<em>Up</em><small>Chemistry Upbound</small></a>

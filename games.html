@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/logo.jpeg"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/src/styles.css"><title>Games — ChemUp</title></head>
+<body data-page="games"><main><section class="sec"><p class="label">Games</p><h2>Play with <em>chemistry</em></h2>
+<div class="box game"><h3>1. Reaction Universe</h3><p>Watch a reaction (A + B → AB) unfold live. Change the temperature and concentration, add a catalyst, watch the rate, and compare runs on the graph. A scientific model, not a real experiment.</p>
+<canvas id="ru" width="640" height="300"></canvas>
+<div class="ctl"><label>Temperature <b id="tv">300</b> K<input id="T" type="range" min="250" max="500" value="300"></label><label>Concentration <b id="cv">30</b><input id="C" type="range" min="10" max="60" value="30"></label><label><input id="cat" type="checkbox"> Catalyst</label><button class="btn" id="go">Start</button><button class="btn" id="rs">Reset (saves run)</button></div>
+<p id="rate">Rate: –</p><canvas id="gr" width="640" height="180"></canvas><p class="dim">Solid: current [A]. Dashed: earlier runs. <span class="dim">● A  ● B  ● AB</span></p></div>
+<div class="box game"><h3>2. Molecular Playground</h3><p>Add atoms, drag them, then press <b>Bond</b> and tap two atoms to connect them (tap again for double/triple). Drag empty space to rotate in 3D.</p>
+<div class="ctl" id="pal"></div><canvas id="mp" width="640" height="360"></canvas>
+<div class="ctl"><button class="btn" id="mode">Mode: Move</button><button class="btn" id="clr">Clear</button></div>
+<p id="fm" class="mf">Formula: –</p><p id="msg" class="dim">Add some atoms to begin.</p></div>
+</section></main><script type="module" src="/src/site.js"></script><script type="module" src="/src/games.js"></script></body></html>
