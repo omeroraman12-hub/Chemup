@@ -1,0 +1,6 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/logo.jpeg"><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="/src/styles.css"><title>Molecular Playground — ChemUp</title></head>
+<body data-page="games"><main><section class="sec"><p class="label"><a href="/games.html">← Games</a></p><h2>Molecular <em>Playground</em></h2>
+<p class="dim">Add atoms, then use Bond to connect them and Cut to break bonds. The structure relaxes into its real 3D shape (VSEPR). Drag empty space to rotate.</p>
+<div class="ctl" id="pal"></div><canvas id="mp" width="640" height="360"></canvas>
+<div class="ctl"><button class="btn on" data-mode="move">Move</button><button class="btn" data-mode="bond">Bond</button><button class="btn" data-mode="cut">Cut</button><button class="btn" id="spin">Spin</button><button class="btn" id="clr">Clear</button></div>
+<p class="mf" id="fm">–</p><p class="dim">Bond energy (sum): <b id="be">0 kJ/mol</b> · Status: <b id="nm">–</b></p><p id="msg" class="dim">Add some atoms to begin.</p></section></main><script type="module" src="/src/site.js"></script><script type="module" src="/src/mp.js"></script></body></html>

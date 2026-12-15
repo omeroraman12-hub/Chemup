@@ -146,3 +146,6 @@ summary{color:var(--ivory)}
 .game{margin-bottom:28px}.game canvas{width:100%;max-width:640px;height:auto;background:#0a1632;border:1px solid var(--rule);border-radius:12px;margin-top:14px;touch-action:none;display:block}
 .ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:14px;color:var(--ivory)}.ctl label{display:flex;flex-direction:column;font-size:14px}.ctl .btn{margin:0;padding:8px 16px}
 .mf{font:400 22px var(--serif);color:var(--ivory)!important}
+.gcards{display:grid;gap:20px;margin-top:24px}@media(min-width:760px){.gcards{grid-template-columns:1fr 1fr}}
+.gcard{display:block;text-decoration:none;color:inherit;transition:transform .25s,border-color .25s}.gcard:hover{transform:translateY(-4px);border-color:var(--ivory)}.gcard h3{color:var(--ivory);margin:10px 0}.gcard .btn{margin-top:14px;display:inline-block}
+.btn.on{background:var(--ivory);color:#0f2044}.el{min-width:44px;padding:8px 12px!important;border-width:2px}
